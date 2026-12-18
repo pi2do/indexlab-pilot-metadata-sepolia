@@ -1,0 +1,38 @@
+{
+  "recordType": "project-metadata-not-a-wallet-standard",
+  "name": "IndexLab Pilot Token",
+  "symbol": "ILPT",
+  "description": "Experimental ERC-20 token deployed on Ethereum Sepolia for interoperability, wallet-display, and metadata-indexing tests. It is a testnet asset with no intended monetary value.",
+  "network": {
+    "name": "Ethereum Sepolia",
+    "chainId": 11155111,
+    "chainIdHex": "0xaa36a7"
+  },
+  "contract": {
+    "address": "0x436016dB2aD9671f292Eb6E6a251AD353bF95c24",
+    "standard": "ERC-20",
+    "decimals": 18,
+    "totalSupplyHuman": "1000000",
+    "totalSupplyBaseUnits": "1000000000000000000000000"
+  },
+  "links": {
+    "blockExplorer": "https://sepolia.etherscan.io/address/0x436016dB2aD9671f292Eb6E6a251AD353bF95c24",
+    "blockscout": "https://eth-sepolia.blockscout.com/address/0x436016dB2aD9671f292Eb6E6a251AD353bF95c24",
+    "sourceVerification": "https://repo.sourcify.dev/11155111/0x436016dB2aD9671f292Eb6E6a251AD353bF95c24"
+  },
+  "logo": {
+    "localFile": "../assets/ilpt-logo-64.png",
+    "publicUrl": null,
+    "status": "not-published"
+  },
+  "market": {
+    "pool": null,
+    "priceSource": null,
+    "status": "not-created-on-sepolia"
+  },
+  "notes": [
+    "This is a testnet token, not a production asset.",
+    "No price, liquidity, value, or redemption claim is made.",
+    "This JSON file is descriptive metadata; it is not a universal wallet-discovery standard."
+  ]
+}

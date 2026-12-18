@@ -1,0 +1,29 @@
+{
+  "recordType": "deployment-evidence",
+  "network": "Ethereum Sepolia",
+  "chainId": 11155111,
+  "contractAddress": "0x436016dB2aD9671f292Eb6E6a251AD353bF95c24",
+  "deployerAddress": "0x017cF0d4D690DC99E68C29EE741de6BA9de12354",
+  "deploymentTransaction": "0x07e9e41cf97e4a28726f6a64a83e421bbefadcf173e85d39b9b84f7a975ec291",
+  "deploymentBlock": 12360206,
+  "contractName": "IndexLabPilotToken",
+  "tokenName": "IndexLab Pilot Token",
+  "tokenSymbol": "ILPT",
+  "decimals": 18,
+  "totalSupplyBaseUnits": "1000000000000000000000000",
+  "compiler": "Solidity 0.8.24",
+  "optimizer": {
+    "enabled": false,
+    "runs": 200
+  },
+  "evmVersion": "cancun",
+  "dependency": "OpenZeppelin Contracts 5.7.0",
+  "verificationEvidence": {
+    "sourcify": "reported-success-in-user-provided-remix-screenshot",
+    "blockscout": "reported-success-in-user-provided-remix-screenshot",
+    "etherscan": "not-submitted-no-api-key",
+    "routescan": "polling-timeout-unconfirmed"
+  },
+  "gasUsed": null,
+  "gasUsedNote": "Not recorded here; the screenshot displayed a transaction-cost field, which must not be assumed to equal receipt gasUsed without checking the receipt."
+}

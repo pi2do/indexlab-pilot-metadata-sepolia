@@ -1,0 +1,6 @@
+Official Uniswap Token List JSON Schema:
+https://uniswap.org/tokenlist.schema.json
+GitHub source:
+https://github.com/Uniswap/token-lists/blob/main/src/tokenlist.schema.json
+
+The package does not vendor a possibly stale copy of the remote schema. Validate against the live official schema before public submission.

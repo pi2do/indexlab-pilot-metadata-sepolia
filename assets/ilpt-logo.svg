@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="IndexLab Pilot Token logo">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14233f"/>
+      <stop offset="1" stop-color="#2457d6"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="62" height="62" rx="16" fill="url(#g)"/>
+  <path d="M18 17h8v30h-8zM31 17h15v7H38v5h7v7h-7v4h9v7H31z" fill="#fff"/>
+  <circle cx="49" cy="15" r="4" fill="#50d9c5"/>
+</svg>
