@@ -1,11 +1,12 @@
+
 {
   "$schema": "https://uniswap.org/tokenlist.schema.json",
   "name": "IndexLab Pilot Token List",
-  "timestamp": "2026-12-18T05:29:23Z",
+  "timestamp": "REEMPLAZAR_TIMESTAMP_UTC",
   "version": {
     "major": 1,
     "minor": 0,
-    "patch": 0
+    "patch": 1
   },
   "keywords": [
     "indexlab",
@@ -20,7 +21,8 @@
       "address": "0x436016dB2aD9671f292Eb6E6a251AD353bF95c24",
       "name": "IndexLab Pilot Token",
       "symbol": "ILPT",
-      "decimals": 18
+      "decimals": 18,
+      "logoURI": "https://pi2do.github.io/indexlab-pilot-metadata-sepolia/assets/ilpt-logo-64.png"
     }
   ]
 }
